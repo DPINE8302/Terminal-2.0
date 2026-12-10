@@ -34,8 +34,8 @@ An interactive retro-terminal style portfolio featuring draggable windows, multi
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/DPINE8302/Terminal.git
-   cd Terminal
+   git clone https://github.com/DPINE8302/Terminal-2.0.git
+   cd Terminal-2.0
    ```
 
 2. **Install dependencies**
